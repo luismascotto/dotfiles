@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Service
+MimeType=inode/directory;
+Actions=openGrok;openCode;openTtt;openLazygit;
+X-KDE-Priority=TopLevel
+
+[Desktop Action openGrok]
+Name=Open Cursor/Grok Here
+Icon=/mnt/Dados/GoogleDrive/Imagens/IconsLogos/Cursor_APP_ICON_25D_DARK1.ico
+Exec=ptyxis --new-window --working-directory=%f -- grok
+
+[Desktop Action openCode]
+Name=Open VSCode Here
+Icon=/mnt/Dados/GoogleDrive/Imagens/IconsLogos/vscode.svg
+Exec=ptyxis --new-window --working-directory=%f -- code
+
+[Desktop Action openTtt]
+Name=Open TTT Here
+Icon=system-file-manager
+Exec=ptyxis --new-window --working-directory=%f -- ttt
+
+[Desktop Action openLazygit]
+Name=Open Lazygit Here
+Icon=/mnt/Dados/GoogleDrive/Imagens/IconsLogos/git.ico
+Exec=ptyxis --new-window --working-directory=%f -- lazygit

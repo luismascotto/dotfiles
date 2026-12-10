@@ -1,0 +1,37 @@
+{
+    "window.autoDetectColorScheme": true,
+    "cursor.composer.queueMessageDefaultBehavior": "steer",
+    "cursor.composer.queueManualSendBehavior2": "steer",
+    "cursor.cpp.enablePartialAccepts": true,
+    "cursor.composer.editorConversationDensity": "compact-ungrouped",
+    "editor.language.brackets": [],
+    "extensions.autoUpdate": "onlyEnabledExtensions",
+    "workbench.editor.autoLockGroups": {
+        "mainThreadWebview-browserPreview": false
+    },
+    "workbench.preferredDarkColorTheme": "Cursor Dark Classic",
+    "workbench.view.showQuietly": {
+        "workbench.panel.output": true
+    },
+    "gitlens.graph.details.location": "auto",
+    "gitlens.graph.changesColumn.enabled": true,
+    "gitlens.views.scm.grouped.views": {
+        "commits": true,
+        "branches": false,
+        "remotes": true,
+        "stashes": false,
+        "tags": true,
+        "worktrees": true,
+        "contributors": true,
+        "fileHistory": false,
+        "repositories": true,
+        "searchAndCompare": false,
+        "launchpad": false
+    },
+    "gitlens.gitCommands.skipConfirmations": [
+        "fetch:command",
+        "stash-push:command",
+        "pull:command"
+    ],
+    "gitlens.views.branches.branches.layout": "list"
+}

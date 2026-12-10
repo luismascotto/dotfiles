@@ -1,0 +1,22 @@
+# Files inside this repo that must never become $HOME symlinks.
+# Stow only links named packages; this list also skips matches *inside* a package.
+
+\.git
+\.gitignore
+\.gitmodules
+\.stowrc
+README\.md
+LICENSE
+
+# Bootstrap / docs (not an installation image)
+bootstrap
+docs
+PACKAGES
+install\.sh
+Makefile
+
+# Editor junk
+\.DS_Store
+Thumbs\.db
+.*\.swp
+.*\.bak

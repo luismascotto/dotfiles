@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/ptyxis --new-window --working-directory="$PWD" "$@"

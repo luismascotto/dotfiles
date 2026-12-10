@@ -1,0 +1,12 @@
+[General]
+TerminalApplication=/home/mascotto/.local/bin/ptyxis-here
+
+[KDE]
+ShowDeleteCommand=false
+
+[KShortcutsDialog Settings]
+Dialog Size=600,480
+
+[PreviewSettings]
+EnableRemoteFolderThumbnail=false
+MaximumRemoteSize=0

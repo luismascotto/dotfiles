@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Service
+MimeType=video/*;video/x-matroska;inode/directory;
+X-KDE-Priority=TopLevel
+Actions=subAuto;
+
+# 1. Silent background run on selected file(s) or folder(s)
+[Desktop Action subAuto]
+Name=Subtitles: Auto
+Icon=/mnt/Dados/GoogleDrive/Imagens/IconsLogos/subtitles.ico
+Exec=ptyxis --new-window --working-directory=%d -- /mnt/Code/Develop/subtitle-sanitizer/subtitle-sanitizer -a %f
+# Exec=bash -c 'for target in "$@"; do /mnt/Code/Develop/subtitle-sanitizer/subtitle-sanitizer -a "$target"; done && notify-send "Subtitles" "Auto extraction finished" || notify-send -u critical "Subtitles" "Auto extraction failed"' _ %F
+

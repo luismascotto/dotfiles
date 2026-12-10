@@ -1,0 +1,4 @@
+christian-kohler.npm-intellisense
+golang.go
+ms-dotnettools.csharp
+ms-dotnettools.vscode-dotnet-runtime

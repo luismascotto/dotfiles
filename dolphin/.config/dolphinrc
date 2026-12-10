@@ -1,0 +1,55 @@
+MenuBar=Disabled
+
+[CompactMode]
+IconSize=22
+
+[ContextMenu]
+ShowCopyMoveMenu=true
+ShowCopyToOtherSplitView=false
+ShowDuplicateHere=false
+ShowMoveToOtherSplitView=false
+ShowOpenInSplitView=false
+
+[DetailsMode]
+HighlightEntireRow=false
+IconSize=22
+LeftPadding=0
+PreviewSize=32
+RightPadding=0
+
+[General]
+AutoExpandFolders=true
+BrowseThroughArchives=true
+CloseSplitViewChoice=RightView
+ConfirmClosingMultipleTabs=false
+EditableUrl=true
+FilterBar=true
+GlobalViewProps=false
+LockPanels=false
+RememberOpenedTabs=false
+ShowFullPath=true
+ShowSelectionToggle=false
+Version=202
+ViewPropsTimestamp=2026,12,1,1,45,10.88
+
+[InformationPanel]
+dateFormat=ShortFormat
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[Notification Messages]
+ConfirmRenameFileType=false
+
+[PreviewSettings]
+Plugins=glycin-image-rs,appimagethumbnail,audiothumbnail,glycin-heif,exrthumbnail,directorythumbnail,heif,imagethumbnail,jpegthumbnail,glycin-jxl,jxl,kraorathumbnail,windowsexethumbnail,windowsimagethumbnail,mobithumbnail,gst-video-thumbnailer,gsthumbnail,rawthumbnail,gst-audio-thumbnailer,librsvg,glycin-svg,svgthumbnail,gnome-font-viewer,ffmpegthumbs,webp-pixbuf
+
+[UiSettings]
+ColorScheme=BreezeDark
+
+[VersionControl]
+enabledPlugins=Git

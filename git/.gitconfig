@@ -1,0 +1,7 @@
+[user]
+	email = gustavomascotto@gmail.com
+	name = Luis Mascotto
+[core]
+	autocrlf = true
+[init]
+	defaultBranch = main

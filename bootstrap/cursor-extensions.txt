@@ -1,0 +1,5 @@
+anysphere.remote-ssh
+catppuccin.catppuccin-vsc
+eamodio.gitlens
+golang.go
+redhat.vscode-yaml

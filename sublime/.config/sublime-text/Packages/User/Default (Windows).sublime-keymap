@@ -1,0 +1,11 @@
+[
+	{ "keys": ["ctrl+shift+s"], "command": "save_all" },
+	{ "keys": ["alt+shift+d"], "command": "duplicate_line" },
+	{ "keys": ["ctrl+d"], "command": "run_macro_file", "args": {"file": "Packages/User/deleteLine.sublime-macro"} },
+	{ "keys": ["alt+space"], "command": "trim_trailing_white_space" },
+	{ "keys": ["alt+left"], "command": "jump_back" },
+	{ "keys": ["alt+right"], "command": "jump_forward" },
+	{ "keys": ["ctrl+[", "ctrl+]"], "command": "reindent", "args": {"single_line": true} },
+	{ "keys": ["ctrl+shift+enter"], "command": "sendtoshell", "args": {"how": "paste_selection"}},
+	{ "keys": ["ctrl+shift+m"], "command": "markdown_preview_enhanced_export_pdf" }
+]

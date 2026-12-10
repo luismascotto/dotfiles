@@ -1,0 +1,17 @@
+{
+	"show_line_endings": true,
+	"show_encoding": true,
+	"index_files": false,
+	"color_scheme": "Packages/Monokai Extended/Monokai Extended Origin.tmTheme",
+	"theme": "Default Dark.sublime-theme",
+	"font_size": 11,
+	"folder_exclude_patterns": [".gity", ".svn", ".hg", "CVS", ".Trash", ".Trash-*"],	"ignored_packages":
+	[
+		"Vintage",
+	],
+	/*"index_files": true,*/
+	"translate_tabs_to_spaces": true,
+	"match_brackets_angle": true,
+	"close_windows_when_empty": true,
+	"highlight_line": true,
+}

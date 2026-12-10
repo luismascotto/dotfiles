@@ -1,0 +1,33 @@
+[Added Associations]
+application/json=sublime-text_subl.desktop;
+application/octet-stream=sublime-text_subl.desktop;
+application/sql=sublime-text_subl.desktop;
+text/markdown=sublime-text_subl.desktop;
+text/plain=sublime-text_subl.desktop;
+text/vnd.trolltech.linguist=sublime-text_subl.desktop;
+video/mp4=io.github.mpc_qt.mpc-qt.desktop;
+video/x-matroska=io.github.mpc_qt.mpc-qt.desktop;
+application/x-desktop=sublime-text_subl.desktop;
+audio/mp4=audacity_audacity.desktop;
+
+[Default Applications]
+application/json=sublime-text_subl.desktop
+application/octet-stream=sublime-text_subl.desktop
+application/sql=sublime-text_subl.desktop
+application/x-gnome-saved-search=org.kde.dolphin.desktop
+inode/directory=org.kde.dolphin.desktop
+text/html=google-chrome.desktop
+text/markdown=sublime-text_subl.desktop
+text/plain=sublime-text_subl.desktop
+text/vnd.trolltech.linguist=sublime-text_subl.desktop
+video/mp4=io.github.mpc_qt.mpc-qt.desktop;
+video/x-matroska=io.github.mpc_qt.mpc-qt.desktop;
+x-scheme-handler/about=google-chrome.desktop
+x-scheme-handler/dbx=dbx-handler.desktop
+x-scheme-handler/grokbot=grok-bot.desktop
+x-scheme-handler/http=google-chrome.desktop
+x-scheme-handler/https=google-chrome.desktop
+x-scheme-handler/kepler=kepler.desktop
+x-scheme-handler/sand=grok-bot.desktop
+x-scheme-handler/unknown=google-chrome.desktop
+application/zip=peazip.desktop

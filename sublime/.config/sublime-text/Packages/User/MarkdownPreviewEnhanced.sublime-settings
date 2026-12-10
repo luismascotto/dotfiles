@@ -1,0 +1,4 @@
+{
+    "server_idle_seconds": 60,
+    "export_dir": "beside_source",
+}

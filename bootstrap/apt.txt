@@ -1,0 +1,9 @@
+# Core CLI (already in your aliases / daily use)
+stow git curl wget unzip
+zsh
+bat fd-find eza fzf zoxide direnv
+btop lazygit
+# Desktop
+dolphin konsole ptyxis flameshot
+# Build helpers often needed
+uuid-runtime inotify-tools
