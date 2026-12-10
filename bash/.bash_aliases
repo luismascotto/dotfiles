@@ -19,14 +19,6 @@ alias cls='clear'
 alias cl='clear'
 
 alias update='sudo -- sh -c "apt update && apt upgrade"'
-#alias odin='cd /usr/local/go/src/bitbucket.org/sptbr/odin/'
-#alias godin='cd /usr/local/go/src/bitbucket.org/sptbr/godin-event-uof/'
-#alias gode='/c/Users/gusta/AppData/Local/Programs/Microsoft\ VS\ Code/Code.exe'
-
-# alias compose='docker-compose -f /home/luka/revelo/mini-repos-iac/scripts/docker-compose.yml up -d'
-# alias repos='cd /home/luka/revelo/mini-repos-iac/'
-# alias harn='/home/luka/revelo/mini-repos-iac/harness.sh .'
-# alias sublime='/c/Program\ Files/Sublime\ Text/sublime_text.exe'
 
 #alias gfall='git fetch --all'
 #alias fall='git fetch --all'

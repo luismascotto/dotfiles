@@ -1,6 +1,10 @@
+# Identity: copy bootstrap/gitconfig.local.example to ~/.gitconfig.local
+# (not stowed, not committed). The include below overrides these placeholders.
 [user]
-	email = gustavomascotto@gmail.com
-	name = Luis Mascotto
+	name = Your Name Here
+	email = you@example.com
+[include]
+	path = ~/.gitconfig.local
 [core]
 	autocrlf = true
 [init]

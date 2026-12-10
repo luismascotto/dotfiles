@@ -52,6 +52,7 @@ stow newapp
 sudo apt install stow git
 git clone git@github.com:luismascotto/dotfiles.git ~/dotfiles
 cd ~/dotfiles
+cp bootstrap/gitconfig.local.example ~/.gitconfig.local   # then put your name/email
 ./install.sh
 # optional, overwrites GNOME keys (mouse left-handed, Super+e → Dolphin, tiling, …):
 ./install.sh --dconf
@@ -71,7 +72,7 @@ GNOME settings live in dconf, not in files under `~/.config` (except a few apps)
 |---|---|
 | `bash` | `.bashrc`, `.bash_aliases` (zoxide/fzf/eza/git helpers), `.profile` |
 | `zsh` | `.zshrc` (Oh My Zsh). The OMZ tree itself is not stored. |
-| `git` | `.gitconfig` |
+| `git` | `.gitconfig` (placeholders + `include ~/.gitconfig.local`) |
 | `xcompose` | Windows-like US-intl compose (`´` + `c` → `ç`) |
 | `locale` | `.pam_environment` (pt_BR formats, A4) |
 | `flameshot` | screenshot defaults |

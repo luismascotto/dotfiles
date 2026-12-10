@@ -3,6 +3,7 @@
 Caches, sessions, secrets, and machine-local junk. Reinstall the app; do not copy these.
 
 ## Never (secrets)
+- `~/.gitconfig.local` (real `user.name` / `user.email`; the stowed `.gitconfig` only has placeholders)
 - `~/.ssh/` private keys, `known_hosts`
 - `~/.gnupg/`
 - `~/.config/rclone/rclone.conf` (Google Drive token)

@@ -12,6 +12,7 @@
 **/rclone.conf
 **/.netrc
 **/SyncSettings.sublime-settings
+**/.gitconfig.local
 **/*.user-ca-bundle
 
 # Runtime / cache / history
