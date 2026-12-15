@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Service
-MimeType=video/*;video/x-matroska;inode/directory;
+MimeType=video/*;application/x-subrip;text/*;inode/directory;
 X-KDE-Priority=TopLevel
 Actions=subAuto;
 
